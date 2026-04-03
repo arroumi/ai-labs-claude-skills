@@ -1,0 +1,11 @@
+{
+  "name": "@ai-labs-claude-skills/daily-briefing",
+  "version": "1.0.0",
+  "description": "Claude AI skill: daily-briefing — automated morning email and calendar digest",
+  "main": "index.js",
+  "files": [
+    "."
+  ],
+  "license": "MIT",
+  "author": "AI Labs"
+}
